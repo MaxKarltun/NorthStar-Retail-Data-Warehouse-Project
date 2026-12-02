@@ -31,7 +31,7 @@ The project is organized into phases. The Phase 2 requirements and Kimball bus m
 | 3 | Warehouse architecture and conceptual data dictionary | Complete |
 | 4 | Star schema, ETL, SCD Type 2, and data quality | Complete |
 | 5 | OLAP and analytical SQL portfolio | Complete |
-| 6 | Physical design and optimization | Planned |
+| 6 | Physical design and optimization | Complete |
 | 7 | Power BI semantic model | Planned |
 | 8 | Executive dashboard and capstone | Planned |
 
@@ -98,6 +98,16 @@ Phase 5 analyzes the sales star schema using Snowflake SQL: time-based roll-up a
 
 The results are reported in the Lab 5 submission; they have not been independently rerun in this repository. The monthly view is a standard view, not a materialized summary, and the RFM segments describe relative behavior rather than confirmed churn.
 
+## Phase 6: Physical design and optimization
+
+Phase 6 documents the Lab 6 resubmission's Snowflake optimization evidence and its deployment and maintenance plan. The benchmark compared warm runs 2 and 3 with result caching disabled for RFM and category-performance queries. The timing results were mixed, and `FACT_SALES` reported only one partition, so clustering benefit is not established.
+
+- [Phase 6 overview and benchmark findings](phase06-physical-design/README.md)
+- [Evidence-backed optimization findings](phase06-physical-design/findings.md)
+- [Snowflake benchmark and maintenance SQL](phase06-physical-design/physical-design.sql)
+
+The repository retains the optional `CLUSTER BY (CUSTOMER_SK, DATE_KEY)` experiment but does not present an unsupported Snowflake `CREATE INDEX` or a verified percentage speed-up. The deployment plan separates development and production, uses `ETL_WH` and `ANALYTICS_WH`, schedules and monitors loads, retains fact data for three years, and uses 7-day production / 1-day development Time Travel settings.
+
 ## Repository map
 
 ```text
@@ -108,7 +118,8 @@ The results are reported in the Lab 5 submission; they have not been independent
 ├── phase 02-dimentional model/   # Requirements, KPIs, grain, dimensions, bus matrix
 ├── phase03-architecture/         # Architecture and conceptual data dictionary
 ├── phase04-star-schema-etl/      # Implemented sales schema, ETL, SCD2, validation
-└── phase05-olap-analytical-sql/  # OLAP queries, monthly view, RFM analysis
+├── phase05-olap-analytical-sql/  # OLAP queries, monthly view, RFM analysis
+└── phase06-physical-design/      # Benchmark findings, clustering experiment, maintenance plan
 ```
 
 ## Technology and methods
