@@ -33,6 +33,12 @@ The timing evidence is for warm runs with result caching disabled:
 
 The benchmark also reported `FACT_SALES.total_partition_count = 1`. This means the tested table had only one reported partition, so clustering and partition skipping could not be established as beneficial. The timing changes are mixed and should not be converted into a claimed percentage speed-up.
 
+## Query 1 — After Clustering: Query Profile, Run 3
+
+![Snowflake Query 1 query profile after clustering, run 3](figures/query-1-after-clustering-run-3.png)
+
+The reported run 3 profile shows the query's scans, joins, aggregations, and window functions. It does not by itself establish an improvement from clustering.
+
 ## Physical design
 
 The reported fact table is `FACT_SALES`. The proposed clustering expressions for the two benchmark patterns are:
