@@ -1,0 +1,44 @@
+// Phase 7 - Power BI measure definitions
+// Adapt table and column names to the deployed semantic model.
+
+Total Revenue =
+SUM ( FACT_SALES[EXTENDED_SALES] )
+
+Total Units =
+SUM ( FACT_SALES[UNITS] )
+
+Total Margin =
+SUM ( FACT_SALES[MARGIN] )
+
+Margin % =
+DIVIDE (
+    [Total Margin],
+    [Total Revenue]
+)
+
+Returned Units =
+SUM ( FACT_RETURNS[RETURN_QTY] )
+
+Return Rate =
+DIVIDE (
+    [Returned Units],
+    [Total Units]
+)
+
+Year-over-Year Growth % =
+VAR CurrentRevenue = [Total Revenue]
+VAR PreviousYearRevenue =
+    CALCULATE (
+        [Total Revenue],
+        DATEADD ( DIM_DATE[FULL_DATE], -1, YEAR )
+    )
+RETURN
+    IF (
+        HASONEVALUE ( DIM_DATE[YEAR] )
+            && NOT ISBLANK ( CurrentRevenue )
+            && NOT ISBLANK ( PreviousYearRevenue ),
+        DIVIDE (
+            CurrentRevenue - PreviousYearRevenue,
+            PreviousYearRevenue
+        )
+    )

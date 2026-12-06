@@ -32,7 +32,7 @@ The project is organized into phases. The Phase 2 requirements and Kimball bus m
 | 4 | Star schema, ETL, SCD Type 2, and data quality | Complete |
 | 5 | OLAP and analytical SQL portfolio | Complete |
 | 6 | Physical design and optimization | Complete |
-| 7 | Power BI semantic model | Planned |
+| 7 | Power BI analytical model and starter visuals | Complete |
 | 8 | Executive dashboard and capstone | Planned |
 
 Phase status reflects the roadmap documented in this repository; see each phase's files for its deliverables.
@@ -108,6 +108,17 @@ Phase 6 documents the Lab 6 resubmission's Snowflake optimization evidence and i
 
 The repository retains the optional `CLUSTER BY (CUSTOMER_SK, DATE_KEY)` experiment but does not present an unsupported Snowflake `CREATE INDEX` or a verified percentage speed-up. The deployment plan separates development and production, uses `ETL_WH` and `ANALYTICS_WH`, schedules and monitors loads, retains fact data for three years, and uses 7-day production / 1-day development Time Travel settings.
 
+## Phase 7: Power BI analytical model and starter visuals
+
+Phase 7 documents the Lab 7 Power BI analytical model built from imported Snowflake snapshot exports. Sales and returns share five dimensions and support measures for revenue, units, margin, year-over-year growth, and return rate.
+
+- [Phase 7 overview and starter-visual summary](phase07-analytical-model/README.md)
+- [Model design and validation findings](phase07-analytical-model/findings.md)
+- [Power BI DAX measure definitions](phase07-analytical-model/measures.dax)
+- [Snowflake validation and refresh SQL](phase07-analytical-model/validation.sql)
+
+The submitted model reconciles to 67,010,688.58 in revenue, 185,926 units sold, 9,963 returned units, 48.46% margin, and a 5.36% return rate. The 2024 annual growth result is 12.71%. Returns are grouped by the original sales date rather than the return date. These are Lab 7 submission results, not independently rerun in this repository.
+
 ## Repository map
 
 ```text
@@ -119,7 +130,8 @@ The repository retains the optional `CLUSTER BY (CUSTOMER_SK, DATE_KEY)` experim
 ├── phase03-architecture/         # Architecture and conceptual data dictionary
 ├── phase04-star-schema-etl/      # Implemented sales schema, ETL, SCD2, validation
 ├── phase05-olap-analytical-sql/  # OLAP queries, monthly view, RFM analysis
-└── phase06-physical-design/      # Benchmark findings, clustering experiment, maintenance plan
+├── phase06-physical-design/      # Benchmark findings, clustering experiment, maintenance plan
+└── phase07-analytical-model/     # Power BI model, measures, visuals, and validation
 ```
 
 ## Technology and methods
