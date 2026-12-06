@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620">
+  <rect width="1200" height="620" fill="#f7f9fc"/>
+  <text x="600" y="58" text-anchor="middle" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#172033">Annual Revenue and Year-over-Year Growth</text>
+  <g stroke="#cbd5e1" stroke-width="2">
+    <line x1="150" x2="1050" y1="500" y2="500"/>
+    <line x1="150" x2="1050" y1="400" y2="400"/>
+    <line x1="150" x2="1050" y1="300" y2="300"/>
+    <line x1="150" x2="1050" y1="200" y2="200"/>
+  </g>
+  <g font-family="Arial, sans-serif" font-size="16" fill="#566176">
+    <text x="138" y="505" text-anchor="end">$0</text><text x="138" y="405" text-anchor="end">$10M</text><text x="138" y="305" text-anchor="end">$20M</text><text x="138" y="205" text-anchor="end">$30M</text>
+  </g>
+  <rect x="300" y="185" width="220" height="315" rx="8" fill="#79aee8"/>
+  <rect x="680" y="145" width="220" height="355" rx="8" fill="#2468a8"/>
+  <g font-family="Arial, sans-serif" text-anchor="middle">
+    <text x="410" y="155" font-size="18" fill="#566176">2023</text><text x="410" y="175" font-size="20" font-weight="700" fill="#2468a8">$31.50M</text>
+    <text x="790" y="115" font-size="18" fill="#566176">2024</text><text x="790" y="135" font-size="20" font-weight="700" fill="#2468a8">$35.51M</text>
+  </g>
+  <rect x="500" y="96" width="190" height="66" rx="33" fill="#dff4e8" stroke="#2f855a" stroke-width="2"/>
+  <text x="595" y="138" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#276749">+12.71%</text>
+  <text x="600" y="570" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#566176">2023: $31,502,707.23  |  2024: $35,507,981.35</text>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="680" viewBox="0 0 1200 680">
+  <rect width="1200" height="680" fill="#f7f9fc"/>
+  <text x="600" y="58" text-anchor="middle" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#172033">Regional Revenue, Margin, and Return Rate</text>
+  <g font-family="Arial, sans-serif" font-size="16" fill="#25324a">
+    <rect x="70" y="100" width="1060" height="76" rx="8" fill="#172033"/>
+    <text x="150" y="145" text-anchor="middle" fill="#fff" font-weight="700">Region</text>
+    <text x="405" y="145" text-anchor="middle" fill="#fff" font-weight="700">Revenue</text>
+    <text x="665" y="145" text-anchor="middle" fill="#fff" font-weight="700">Margin</text>
+    <text x="925" y="145" text-anchor="middle" fill="#fff" font-weight="700">Return Rate</text>
+  </g>
+  <g font-family="Arial, sans-serif" font-size="17" fill="#25324a">
+    <g><rect x="70" y="188" width="1060" height="66" rx="6" fill="#fff"/><text x="150" y="229" text-anchor="middle" font-weight="700">Online</text><text x="405" y="229" text-anchor="middle">$13,303,313.12</text><text x="665" y="229" text-anchor="middle">52.11%</text><text x="925" y="229" text-anchor="middle">5.82%</text></g>
+    <g><rect x="70" y="266" width="1060" height="66" rx="6" fill="#edf3fb"/><text x="150" y="307" text-anchor="middle" font-weight="700">West</text><text x="405" y="307" text-anchor="middle">$13,910,513.98</text><text x="665" y="307" text-anchor="middle">49.34%</text><text x="925" y="307" text-anchor="middle">5.05%</text></g>
+    <g><rect x="70" y="344" width="1060" height="66" rx="6" fill="#fff"/><text x="150" y="385" text-anchor="middle" font-weight="700">Midwest</text><text x="405" y="385" text-anchor="middle">$11,227,001.95</text><text x="665" y="385" text-anchor="middle">48.72%</text><text x="925" y="385" text-anchor="middle">5.32%</text></g>
+    <g><rect x="70" y="422" width="1060" height="66" rx="6" fill="#edf3fb"/><text x="150" y="463" text-anchor="middle" font-weight="700">Southeast</text><text x="405" y="463" text-anchor="middle">$11,535,875.54</text><text x="665" y="463" text-anchor="middle">46.67%</text><text x="925" y="463" text-anchor="middle">5.21%</text></g>
+    <g><rect x="70" y="500" width="1060" height="66" rx="6" fill="#fff"/><text x="150" y="541" text-anchor="middle" font-weight="700">Northeast</text><text x="405" y="541" text-anchor="middle">$11,004,462.49</text><text x="665" y="541" text-anchor="middle">48.10%</text><text x="925" y="541" text-anchor="middle">5.48%</text></g>
+  </g>
+  <rect x="70" y="578" width="1060" height="66" rx="6" fill="#dfeaf5" stroke="#2468a8" stroke-width="2"/>
+  <g font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#17365d">
+    <text x="150" y="619" text-anchor="middle">Total</text><text x="405" y="619" text-anchor="middle">$67,010,688.58</text><text x="665" y="619" text-anchor="middle">48.46%</text><text x="925" y="619" text-anchor="middle">5.36%</text>
+  </g>
+</svg>

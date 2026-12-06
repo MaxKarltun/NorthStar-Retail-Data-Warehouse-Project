@@ -10,6 +10,36 @@ Phase 7 documents the Lab 7 Power BI analytical model for NorthStar Retail. It c
 | [Model design and validation findings](findings.md) | Relationship design, visuals, reconciliations, and refresh limitations |
 | [Validation SQL](validation.sql) | Snowflake checks for revenue, units, margin, returns, and growth |
 
+## Figure 1 - Shared analytical model
+
+![NorthStar Power BI star-schema model](figures/model-design.svg)
+
+**Figure 1.** Sales and returns share the Date, Customer, Product, Store, and Promotion dimensions.
+
+## Figure 2 - Total revenue and units
+
+![Total revenue and units cards](figures/total-revenue-units.svg)
+
+**Figure 2.** Reported Power BI totals for revenue and units sold.
+
+## Figure 3 - Regional performance
+
+![Regional revenue and margin performance](figures/regional-performance.svg)
+
+**Figure 3.** Revenue, margin percentage, and return rate by store region.
+
+## Figure 4 - Annual revenue and growth
+
+![Annual revenue and year-over-year growth](figures/annual-growth.svg)
+
+**Figure 4.** 2024 revenue grew 12.71% from 2023.
+
+## Figure 5 - Units sold and returned
+
+![Units sold and returned comparison](figures/units-sold-returned.svg)
+
+**Figure 5.** The submitted report compares 185,926 units sold with 9,963 units returned.
+
 ## Model scope
 
 The model uses imported CSV exports from Snowflake as a data snapshot:

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520">
+  <rect width="1200" height="520" fill="#f7f9fc"/>
+  <text x="600" y="58" text-anchor="middle" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#172033">Lab 7 Reported Totals</text>
+  <rect x="95" y="125" width="470" height="270" rx="16" fill="#fff" stroke="#2468a8" stroke-width="3"/>
+  <text x="330" y="190" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#566176">Total Revenue</text>
+  <text x="330" y="282" text-anchor="middle" font-family="Arial, sans-serif" font-size="50" font-weight="700" fill="#2468a8">$67.01M</text>
+  <text x="330" y="328" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#566176">$67,010,688.58</text>
+  <rect x="635" y="125" width="470" height="270" rx="16" fill="#fff" stroke="#7a5bd4" stroke-width="3"/>
+  <text x="870" y="190" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#566176">Units Sold</text>
+  <text x="870" y="282" text-anchor="middle" font-family="Arial, sans-serif" font-size="50" font-weight="700" fill="#7a5bd4">185,926</text>
+  <text x="870" y="328" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#566176">Returned: 9,963</text>
+  <text x="600" y="456" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#566176">Source: reported Lab 7 Snowflake validation</text>
+</svg>
