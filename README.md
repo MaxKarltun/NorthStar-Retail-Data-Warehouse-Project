@@ -1,5 +1,7 @@
 <div align="center">
 
+![NorthStar Retail Executive Dashboard](docs/northstar-executive-dashboard.png)
+
 # NorthStar Retail Data Warehouse
 
 ### From operational data to trusted business insight
