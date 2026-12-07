@@ -33,7 +33,7 @@ The project is organized into phases. The Phase 2 requirements and Kimball bus m
 | 5 | OLAP and analytical SQL portfolio | Complete |
 | 6 | Physical design and optimization | Complete |
 | 7 | Power BI analytical model and starter visuals | Complete |
-| 8 | Executive dashboard and capstone | Planned |
+| 8 | Executive dashboard and capstone | Complete |
 
 Phase status reflects the roadmap documented in this repository; see each phase's files for its deliverables.
 
@@ -119,6 +119,19 @@ Phase 7 documents the Lab 7 Power BI analytical model built from imported Snowfl
 
 The submitted model reconciles to 67,010,688.58 in revenue, 185,926 units sold, 9,963 returned units, 48.46% margin, and a 5.36% return rate. The 2024 annual growth result is 12.71%. Returns are grouped by the original sales date rather than the return date. These are Lab 7 submission results, not independently rerun in this repository.
 
+## Phase 8: Executive dashboard and capstone
+
+Phase 8 presents the final NorthStar executive Power BI dashboard, translating the warehouse from technical reporting into an executive decision-support platform. The final view governs reconciled measures across interactive date, region, product-category, and sales-channel slicers.
+
+**Key result:** Two Doorbuster promotions produce negative net margin. Leadership should discontinue those campaigns and direct resources toward profitable promotions.
+
+![Final NorthStar executive dashboard](phase08-executive-dashboard-and-capstone/figures/northstar-executive-dashboard.svg)
+
+- [Phase 8 overview and capstone README](phase08-executive-dashboard-and-capstone/README.md)
+- [Executive dashboard evidence](phase08-executive-dashboard-and-capstone/figures/northstar-executive-dashboard.svg)
+
+The dashboard reports $67,010,688.58 in revenue, 48.46% margin, 12.71% year-over-year growth, and a 5.36% return rate. It emphasizes sales trends, promotional profitability, customer-segment value, and return-rate hotspots.
+
 ## Repository map
 
 ```text
@@ -131,7 +144,8 @@ The submitted model reconciles to 67,010,688.58 in revenue, 185,926 units sold, 
 ├── phase04-star-schema-etl/      # Implemented sales schema, ETL, SCD2, validation
 ├── phase05-olap-analytical-sql/  # OLAP queries, monthly view, RFM analysis
 ├── phase06-physical-design/      # Benchmark findings, clustering experiment, maintenance plan
-└── phase07-analytical-model/     # Power BI model, measures, visuals, and validation
+├── phase07-analytical-model/     # Power BI model, measures, visuals, and validation
+└── phase08-executive-dashboard-and-capstone/ # Final executive dashboard and capstone
 ```
 
 ## Technology and methods
@@ -140,7 +154,7 @@ The submitted model reconciles to 67,010,688.58 in revenue, 185,926 units sold, 
 - **Warehouse implementation:** Snowflake
 - **Proposed ETL:** SQL-based transformations and loads; Python is not required
 - **Dimensional modeling:** Kimball bus matrix, conformed dimensions, and declared grain
-- **Planned reporting:** Power BI
+- **Reporting:** Power BI
 
 ## Author
 

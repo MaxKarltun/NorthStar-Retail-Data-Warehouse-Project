@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900">
+  <rect width="1200" height="900" fill="#eef4f8"/>
+  <rect width="1200" height="58" fill="#ffffff"/>
+  <text x="35" y="38" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#1f3d5c">NorthStar Retail Executive Dashboard</text>
+
+  <g font-family="Arial, sans-serif">
+    <rect x="35" y="82" width="260" height="145" rx="8" fill="#ffffff" stroke="#dc6b43" stroke-width="5"/>
+    <text x="55" y="115" font-size="16" fill="#667788">Total Revenue</text>
+    <text x="55" y="178" font-size="34" font-weight="700" fill="#17324d">$67.01M</text>
+
+    <rect x="315" y="82" width="260" height="145" rx="8" fill="#ffffff" stroke="#2d89b9" stroke-width="5"/>
+    <text x="335" y="115" font-size="16" fill="#667788">Margin %</text>
+    <text x="335" y="178" font-size="34" font-weight="700" fill="#17324d">48.46%</text>
+
+    <rect x="595" y="82" width="260" height="145" rx="8" fill="#ffffff" stroke="#22a34a" stroke-width="5"/>
+    <text x="615" y="115" font-size="16" fill="#667788">YoY Growth</text>
+    <text x="615" y="178" font-size="34" font-weight="700" fill="#17324d">12.71%</text>
+
+    <rect x="875" y="82" width="290" height="145" rx="8" fill="#ffffff" stroke="#9b59b6" stroke-width="5"/>
+    <text x="895" y="115" font-size="16" fill="#667788">Return Rate</text>
+    <text x="895" y="178" font-size="34" font-weight="700" fill="#17324d">5.36%</text>
+  </g>
+
+  <g font-family="Arial, sans-serif">
+    <rect x="35" y="250" width="555" height="280" rx="6" fill="#ffffff"/>
+    <text x="55" y="282" font-size="18" font-weight="700" fill="#17324d">Two Doorbuster promotions lose money on every sale</text>
+    <g font-size="13" fill="#526476">
+      <text x="55" y="328">No Promotion</text>
+      <text x="55" y="358">Summer Sale</text>
+      <text x="55" y="388">Back to School</text>
+      <text x="55" y="418">Loyalty Rewards</text>
+      <text x="55" y="448">Holiday Special</text>
+      <text x="55" y="478">Cyber Week Doorbuster</text>
+      <text x="55" y="508">Doorbuster Electronics Blowout</text>
+    </g>
+    <rect x="330" y="316" width="220" height="18" fill="#3a87c5"/>
+    <rect x="330" y="346" width="185" height="18" fill="#3a87c5"/>
+    <rect x="330" y="376" width="160" height="18" fill="#3a87c5"/>
+    <rect x="330" y="406" width="140" height="18" fill="#3a87c5"/>
+    <rect x="330" y="436" width="110" height="18" fill="#3a87c5"/>
+    <rect x="315" y="466" width="15" height="18" fill="#d9534f"/>
+    <rect x="300" y="496" width="30" height="18" fill="#d9534f"/>
+
+    <rect x="610" y="250" width="555" height="280" rx="6" fill="#ffffff"/>
+    <text x="630" y="282" font-size="18" font-weight="700" fill="#17324d">Revenue grew 12.71% in 2024</text>
+    <g stroke="#e6edf3">
+      <line x1="630" y1="490" x2="1135" y2="490"/>
+      <line x1="630" y1="430" x2="1135" y2="430"/>
+      <line x1="630" y1="370" x2="1135" y2="370"/>
+      <line x1="630" y1="310" x2="1135" y2="310"/>
+    </g>
+    <polyline points="630,490 655,470 680,478 705,445 730,452 755,430 780,438 805,405 830,412 855,390 880,398 905,360 930,370 955,342 980,350 1005,318 1030,326 1055,302 1080,310 1105,280 1135,292" fill="none" stroke="#3186c8" stroke-width="4"/>
+  </g>
+
+  <g font-family="Arial, sans-serif">
+    <rect x="35" y="550" width="555" height="280" rx="6" fill="#ffffff"/>
+    <text x="55" y="582" font-size="18" font-weight="700" fill="#17324d">Regular and Premium generate the most revenue</text>
+    <g font-size="13" fill="#526476">
+      <text x="55" y="625">Regular</text>
+      <text x="55" y="675">Premium</text>
+      <text x="55" y="725">VIP</text>
+      <text x="55" y="775">Budget</text>
+    </g>
+    <rect x="150" y="610" width="395" height="30" fill="#3a87c5"/>
+    <rect x="150" y="660" width="380" height="30" fill="#3a87c5"/>
+    <rect x="150" y="710" width="265" height="30" fill="#3a87c5"/>
+    <rect x="150" y="760" width="220" height="30" fill="#3a87c5"/>
+
+    <rect x="610" y="550" width="555" height="280" rx="6" fill="#ffffff"/>
+    <text x="630" y="582" font-size="18" font-weight="700" fill="#17324d">Apparel and Electronics are return-rate hotspots</text>
+    <g font-size="13" fill="#526476">
+      <text x="630" y="625">Apparel</text>
+      <text x="630" y="675">Electronics</text>
+      <text x="630" y="725">Furniture</text>
+      <text x="630" y="775">Other categories</text>
+    </g>
+    <rect x="760" y="610" width="330" height="30" fill="#3a87c5"/>
+    <rect x="760" y="660" width="250" height="30" fill="#3a87c5"/>
+    <rect x="760" y="710" width="210" height="30" fill="#3a87c5"/>
+    <rect x="760" y="760" width="170" height="30" fill="#3a87c5"/>
+  </g>
+
+  <rect x="35" y="850" width="1130" height="32" rx="4" fill="#ffffff"/>
+  <text x="55" y="872" font-family="Arial, sans-serif" font-size="13" fill="#526476">Slicers: Date range | Region | Product category | Sales channel</text>
+</svg>
